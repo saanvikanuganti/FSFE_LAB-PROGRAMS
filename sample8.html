@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Password Validation</title>
+    </head>
+    <body>
+        <h2>Password Validation</h2>
+        <input type="password" id="pwd"
+        placeholder="Enter password">
+        <button onclick="check()">Submit</button>
+        <p id="err"></p>
+        <script>
+            function check(){
+                let p=document.getElementById("pwd").value;
+                if(p.length<8){
+                    document.getElementById("err").innerHTML="Password must be atleast 8 characters";
+                }else{
+                    document.getElementbyId("err").innerHTML="Valid password";
+                }
+            }
+        </script>
+    </body>
+</html>

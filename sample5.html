@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Responsive Cards</title>
+        <meta name="viewport"
+        content="width=device-width, inital-scale=1.0">
+        <style>
+            .cards{
+                display: grid;
+                grid-template-columns: repeat(3,1fr);
+                gap: 16px;
+            }
+            .card{
+                background-color: lightblue;
+                padding: 30px;
+                text-align: center;
+            }
+            @media(max-width: 600px){
+                .cards{
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Responsive Card Layout</h1>
+        <div class="cards">
+            <div class="card">
+                <h2>Card 1</h2>
+                <p>First card content</p>
+            </div>
+            <div class="card">
+                <h2>Card 2</h2>
+                <p>Second card content</p>
+            </div>
+            <div class="card">
+                <h2>Card 3</h2>
+                <p>Third card content</p>
+            </div>
+        </div>
+    </body>
+</html>
